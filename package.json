@@ -1,0 +1,7 @@
+{
+  "name": "abram-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abram's freelance web developer portfolio with a contact API on Vercel",
+  "engines": { "node": "20.x" }
+}
